@@ -24,7 +24,7 @@ jobs:
           target: ${{ matrix.target }}
           manylinux: ${{ matrix.platform }}
           args: --release --out dist --interpreter 3.11 3.14t
-      - uses: astral-sh/setup-uv@v10.3.2
+      - uses: astral-sh/setup-uv@v10.4.2
         if: matrix.smoke
       - name: Import the wheels
         if: matrix.smoke
@@ -54,7 +54,7 @@ jobs:
         with:
           target: ${{ matrix.target }}
           args: --release --out dist --interpreter 3.11 3.14t
-      - uses: astral-sh/setup-uv@v10.3.2
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Import the wheels
         shell: bash
         run: scripts/smoke.sh dist
@@ -76,7 +76,7 @@ jobs:
         with:
           target: x64
           args: --release --out dist --interpreter 3.11 3.14t
-      - uses: astral-sh/setup-uv@v10.3.2
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Import the wheels
         shell: bash
         run: scripts/smoke.sh dist

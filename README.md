@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/fast-math-rs)](https://pypi.org/project/fast-math-rs/)
 [![Python](https://img.shields.io/pypi/pyversions/fast-math-rs)](https://pypi.org/project/fast-math-rs/)
-[![CI](https://github.com/troyan-dy/fast_math/actions/workflows/ci.yml/badge.svg)](https://github.com/troyan-dy/fast_math/actions/workflows/ci.yml)
+[![CI](https://github.com/troyan-dy/fast-math-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/troyan-dy/fast-math-rs/actions/workflows/ci.yml)
 [![License](https://img.shields.io/pypi/l/fast-math-rs)](LICENSE)
 
 Arithmetic and number theory on Python numbers, implemented in Rust.

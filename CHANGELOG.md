@@ -6,6 +6,15 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-21
+
+### Changed
+
+- Dev dependencies updated to their current releases (hypothesis 6.177, mypy 2.5, pytest 9.2, ruff 0.17.8,
+  wemake-python-styleguide 1.9.1) and maturin build requirement to `>=1.16,<2`.
+- GitHub Actions workflows updated to `astral-sh/setup-uv@v10.4.2`.
+- Updated repository URLs, CI badge, and documentation references to `troyan-dy/fast-math-rs`.
+
 ## [0.1.1] - 2026-10-24
 
 ### Changed
@@ -33,6 +42,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 - Property tests of every function against Python itself with hypothesis, Rust unit tests of the core, and
   benchmarks against the builtins and plain Python (`docs/benchmarks.md`).
 
-[Unreleased]: https://github.com/troyan-dy/fast_math/compare/v0.1.1...HEAD
-[0.1.1]: https://github.com/troyan-dy/fast_math/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/troyan-dy/fast_math/releases/tag/v0.1.0
+[Unreleased]: https://github.com/troyan-dy/fast-math-rs/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/troyan-dy/fast-math-rs/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/troyan-dy/fast-math-rs/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/troyan-dy/fast-math-rs/releases/tag/v0.1.0
