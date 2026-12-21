@@ -1,6 +1,6 @@
 [project]
 name = "fast-math-rs"
-version = "0.1.1"
+version = "0.1.2"
 description = "Arithmetic and number theory on Python numbers, implemented in Rust"
 readme = "README.md"
 license = "MIT"
@@ -39,23 +39,23 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/troyan-dy/fast_math"
-Repository = "https://github.com/troyan-dy/fast_math"
-Issues = "https://github.com/troyan-dy/fast_math/issues"
-Changelog = "https://github.com/troyan-dy/fast_math/blob/master/CHANGELOG.md"
+Homepage = "https://github.com/troyan-dy/fast-math-rs"
+Repository = "https://github.com/troyan-dy/fast-math-rs"
+Issues = "https://github.com/troyan-dy/fast-math-rs/issues"
+Changelog = "https://github.com/troyan-dy/fast-math-rs/blob/master/CHANGELOG.md"
 
 [dependency-groups]
 dev = [
-  "hypothesis>=6.170",
-  "mypy>=2.4",
-  "pytest>=9.1",
+  "hypothesis>=6.177",
+  "mypy>=2.5",
+  "pytest>=9.2",
   "pytest-cov>=7.1",
-  "ruff>=0.17",
-  "wemake-python-styleguide>=1.8.1",
+  "ruff>=0.17.8",
+  "wemake-python-styleguide>=1.9.1",
 ]
 
 [build-system]
-requires = ["maturin>=1.15,<2"]
+requires = ["maturin>=1.16,<2"]
 build-backend = "maturin"
 
 [tool.maturin]

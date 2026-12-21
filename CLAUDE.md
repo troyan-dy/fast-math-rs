@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues for troyan-dy/fast_math, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues for troyan-dy/fast-math-rs, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

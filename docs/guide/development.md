@@ -58,5 +58,5 @@ Every pull request also builds the wheels of every target, so a platform that st
 merge, not in the release.
 
 PyPI publishing uses [Trusted Publishing](https://docs.pypi.org/trusted-publishers/): the `pypi` environment
-of the repository and a trusted publisher on PyPI for `troyan-dy/fast_math`, workflow `release.yml`,
+of the repository and a trusted publisher on PyPI for `troyan-dy/fast-math-rs`, workflow `release.yml`,
 environment `pypi`. No token is stored.
